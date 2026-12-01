@@ -28,9 +28,9 @@ export const flagshipProgram = {
     { title: "Readiness gates before the core", description: "P1 infrastructure and P2 ML foundations tell you early whether you're ready. Both are due at the end of week 2." }
   ],
   proofLinks: [
-    { label: "Start here", href: "https://github.com/deep-skill-networks/course-hub/blob/main/START-HERE.md" },
-    { label: "Course hub (syllabus, radar, case library)", href: "https://github.com/deep-skill-networks/course-hub" },
-    { label: "Shared toolkit (open source)", href: "https://github.com/deep-skill-networks/shared-toolkit" }
+    { label: "Start here", href: "https://github.com/deep-skills-network/course-hub/blob/main/START-HERE.md" },
+    { label: "Course hub (syllabus, radar, case library)", href: "https://github.com/deep-skills-network/course-hub" },
+    { label: "Shared toolkit (open source)", href: "https://github.com/deep-skills-network/shared-toolkit" }
   ],
   technologyStack: {
     featured: [
