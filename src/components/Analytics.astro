@@ -90,8 +90,8 @@ document.addEventListener("click", function (event) {
         const CONSENT_KEY = "skillup:analytics-consent";
 
         function loadAnalytics() {
-          if (window.__skillupAnalyticsLoaded) return;
-          window.__skillupAnalyticsLoaded = true;
+          if (window.__deepSkillsAnalyticsLoaded) return;
+          window.__deepSkillsAnalyticsLoaded = true;
 
           const gtagSrc = document.createElement("script");
           gtagSrc.async = true;

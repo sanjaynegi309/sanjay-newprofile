@@ -1,9 +1,8 @@
 import { analytics } from "./analytics";
-import { brand } from "./brand";
 
 export const home = {
   seo: {
-    title: `AI Engineering Mentorship with ${brand.mentor.name}`,
+    title: "AI Engineering Mentorship for Experienced Engineers",
     description: "Practical, mentor-led AI engineering education for experienced professionals. Explore the flagship AI Engineer to FDE to GenAI Architect journey, live bootcamps, and corporate training."
   },
   hero: {
@@ -20,9 +19,9 @@ export const home = {
     title: "One Journey. Three AI Engineering Capabilities.",
     description: "Four months of live learning, followed by twelve additional months of continued production AI engineering and architecture discussions.",
     stages: [
-      { action: "Build", capability: "AI Engineer", description: "Engineer practical, production-oriented AI applications." },
-      { action: "Deliver", capability: "Forward Deployed Engineer", description: "Translate business requirements into deployable AI solutions." },
-      { action: "Architect", capability: "GenAI Architect", description: "Design and defend sound production AI architectures." }
+      { capability: "AI Engineer", description: "Engineer practical, production-oriented AI applications." },
+      { capability: "Forward Deployed Engineer", description: "Translate business requirements into deployable AI solutions." },
+      { capability: "GenAI Architect", description: "Design and defend sound production AI architectures." }
     ],
     action: { label: "Explore the Complete Journey", href: "/programs/", analyticsEvent: analytics.events.programView }
   },

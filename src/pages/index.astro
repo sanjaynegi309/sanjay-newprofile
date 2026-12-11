@@ -8,12 +8,12 @@ import SectionHeader from "@components/SectionHeader.astro";
 import TeachingExperiment from "@components/TeachingExperiment.astro";
 import { home } from "@config/home";
 import { januaryBootcamps } from "@config/januaryBootcamps";
+import { brand } from "@config/brand";
 import BaseLayout from "@layouts/BaseLayout.astro";
-
-const journeyConnectors = ["01", "02", "03"];
 ---
 
 <BaseLayout seo={{ title: home.seo.title, description: home.seo.description, canonicalPath: "/" }}>
+  <script type="application/ld+json" is:inline set:html={JSON.stringify({ "@context": "https://schema.org", "@type": "Organization", name: brand.legalName, alternateName: brand.name, url: "https://sanjaynegi.in/", logo: "https://sanjaynegi.in/logo.png" })} />
   <div class="overflow-hidden">
     <section class="section-atmospheric relative isolate py-14 sm:py-20 lg:py-24" aria-labelledby="home-title">
       <InteractiveAIAmbientBackground variant="hero" />
@@ -42,16 +42,16 @@ const journeyConnectors = ["01", "02", "03"];
     <section class="border-y border-white/10 bg-black py-14 sm:py-20">
       <Container>
         <SectionHeader eyebrow={home.journey.eyebrow} title={home.journey.title} description={home.journey.description} class="max-w-3xl" />
-        <ol class="mt-10 grid gap-4 lg:grid-cols-3">
+        <div class="mt-10 grid gap-4 lg:grid-cols-3">
           {home.journey.stages.map((stage, index) => (
             <li class="glass-card relative p-6 lg:min-h-64">
-              <div class="flex items-center justify-between gap-4"><span class="font-mono text-sm text-accent-300">{journeyConnectors[index]}</span><span class="badge badge-cyan">{stage.action}</span></div>
-              <h3 class="mt-8 font-display text-2xl font-semibold text-white">{stage.capability}</h3>
+              <h3 class="font-display text-2xl font-semibold text-white">{stage.capability}</h3>
               <p class="mt-4 text-sm leading-6 text-white/65">{stage.description}</p>
               {index < home.journey.stages.length - 1 && <span class="absolute -right-3 top-1/2 z-10 hidden h-px w-6 bg-accent-300 lg:block" aria-hidden="true"></span>}
             </li>
           ))}
-        </ol>
+        </div>
+        <p class="mt-6 max-w-3xl text-sm leading-6 text-white/65">Built together across all 16 weeks. Forward Deployed Engineer practice runs through every stage.</p>
         <div class="mt-8"><Button href={home.journey.action.href} analyticsEvent={home.journey.action.analyticsEvent}>{home.journey.action.label}</Button></div>
       </Container>
     </section>

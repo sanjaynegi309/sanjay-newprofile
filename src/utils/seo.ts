@@ -3,6 +3,7 @@ import { withBase } from "./url";
 
 export type PageSeo = {
   title?: string;
+  titleOverride?: string;
   description?: string;
   canonicalPath?: string;
   noindex?: boolean;

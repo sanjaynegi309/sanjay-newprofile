@@ -1,7 +1,7 @@
 import { brand } from "./brand";
 import { site } from "./site";
 
-const seoSiteName = "Deep Skills Network";
+const seoSiteName = brand.name;
 
 export type SeoConfig = {
   defaultTitle: string;

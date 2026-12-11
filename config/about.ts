@@ -5,9 +5,9 @@ export const about = {
     eyebrow: "Meet your AI Engineering mentor",
     title: "Real Engineering Experience. Practical AI Mentorship.",
     supporting: "I teach AI the way experienced engineers learn best: by building, reviewing, and explaining decisions.",
-    description: "I'm Sanjay Negi. After more than two decades across enterprise software design, development, testing, deployment, monitoring, and production support, I built my own route into AI Engineering—and turned that route into structured mentorship for other professionals.",
+    description: "I'm Sanjay Negi. After 22+ years across enterprise software design, development, testing, deployment, monitoring, and production support, I built my own route into AI Engineering—and turned that route into structured mentorship for other professionals.",
     paragraphs: [
-      "I'm Sanjay Negi. After more than two decades across enterprise software design, development, testing, deployment, monitoring, and production support, I built my own route into AI Engineering.",
+      "I'm Sanjay Negi. After 22+ years across enterprise software design, development, testing, deployment, monitoring, and production support, I built my own route into AI Engineering.",
       "Today, I use that experience to help working professionals develop practical AI engineering capabilities—from building applications to delivering enterprise solutions and making sound architecture decisions."
     ],
     highlights: ["22+ Years in Software Engineering", "AI Engineering • FDE • GenAI Architecture"],

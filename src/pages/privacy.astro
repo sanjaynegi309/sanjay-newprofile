@@ -14,7 +14,7 @@ const { Content } = await render(page);
 
 <BaseLayout
   seo={{
-    title: page.data.seo.title ?? page.data.title,
+    titleOverride: "Privacy Policy | Deep Skills Network",
     description: page.data.seo.description ?? page.data.description,
     canonicalPath: "/privacy/",
     noindex: page.data.seo.noindex,
