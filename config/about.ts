@@ -23,7 +23,7 @@ export const about = {
       "When generative AI began changing software work, I explored courses and tutorials like many experienced engineers.",
       "They helped me understand individual tools and concepts. But knowing how a framework works is different from knowing how to design, build, evaluate, and operate a complete AI system.",
       "I wanted a learning approach that connected AI engineering to the software fundamentals professionals already understand: requirements, architecture, implementation, testing, deployment, monitoring, and technical decision-making.",
-      "That's the thinking behind SkillUp."
+      "That's the thinking behind Deep Skills Network."
     ],
     quote: "My goal is to help experienced professionals build AI systems they can test, deploy, review, and explain—not simply complete another collection of tutorials."
   },

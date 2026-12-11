@@ -112,9 +112,9 @@ export const corporate = {
     note: "Deliverables depend on the agreed engagement scope, team readiness, and training format."
   },
   why: {
-    eyebrow: "Why SkillUp",
+    eyebrow: "Why Deep Skills Network",
     title: "Practitioner-Led. Built Around Your Real Work.",
-    description: "SkillUp training is personally designed and led by Sanjay Negi. With more than two decades of experience across the enterprise software lifecycle, the approach connects modern AI engineering to requirements, architecture, implementation, testing, deployment, monitoring, and production considerations."
+    description: "Deep Skills Network's training is personally designed and led by Sanjay Negi. With more than two decades of experience across the enterprise software lifecycle, the approach connects modern AI engineering to requirements, architecture, implementation, testing, deployment, monitoring, and production considerations."
   },
   finalCta: {
     title: "Let's Discuss Your Team's AI Training Needs.",
