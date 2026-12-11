@@ -10,7 +10,7 @@ seo:
 
 ## Training that fits how your team already works
 
-SkillUp designs corporate AI training around your team's existing tools, workflows, and delivery practices rather than a generic curriculum. Wherever possible, sessions are built from real examples pulled from your codebase, product surface, or operating model.
+SkillUp with Sanjay designs corporate AI training around your team's existing tools, workflows, and delivery practices rather than a generic curriculum. Wherever possible, sessions are built from real examples pulled from your codebase, product surface, or operating model.
 
 ## What a typical engagement includes
 

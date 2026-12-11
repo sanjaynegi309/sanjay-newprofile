@@ -16,7 +16,6 @@ const SOCIAL_LABELS: Record<keyof typeof site.social, string> = {
 };
 
 const socialLinks = Object.entries(site.social).filter(([, href]) => Boolean(href));
-const currentYear = new Date().getFullYear();
 ---
 
 <footer class="site-footer">
@@ -36,6 +35,7 @@ const currentYear = new Date().getFullYear();
           <img src={withBase(brand.logo.horizontal)} alt="Deep Skills Network" width="325" height="100" loading="lazy" class="h-auto w-64 max-w-full sm:w-72" />
         </a>
         <p class="max-w-sm text-sm leading-6 text-neutral-300">{brand.description}</p>
+        <p class="max-w-sm text-sm leading-6 text-neutral-300">SkillUp with Sanjay is the professional learning brand of Deep Skills Network.</p>
         {
           site.contact.email && (
             <a
@@ -112,7 +112,7 @@ const currentYear = new Date().getFullYear();
         </svg>
         <span class="sr-only" data-motion-label>Enable background motion</span>
       </button>
-      <p>&copy; {currentYear} {brand.legalName}. All rights reserved.</p>
+      <p>&copy; 2026 Deep Skills Network. All rights reserved.</p>
     </div>
   </Container>
 </footer>

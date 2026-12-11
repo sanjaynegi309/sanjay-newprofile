@@ -48,7 +48,7 @@ export const navigation: NavigationConfig = {
     {
       label: "About",
       href: "/about/",
-      description: "How SkillUp teaches AI"
+      description: "How SkillUp with Sanjay teaches AI"
     }
   ],
   footer: [
