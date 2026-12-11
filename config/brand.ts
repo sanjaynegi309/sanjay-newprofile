@@ -6,6 +6,7 @@ export type BrandConfig = {
   logo: {
     text: string;
     mark: string;
+    horizontal: string;
   };
   mentor: { name: string; role: string };
   voice: {
@@ -15,13 +16,14 @@ export type BrandConfig = {
 
 export const brand: BrandConfig = {
   name: "SkillUp",
-  legalName: "SkillUp Learning",
+  legalName: "Deep Skills Network",
   tagline: "Mentor-led AI education for modern teams",
   description:
     "SkillUp helps professionals and organizations build useful AI skills through structured programs, workshops, and hands-on learning.",
   logo: {
-    text: "SkillUp",
-    mark: "/logo.png"
+    text: "Deep Skills Network",
+    mark: "/logo.png",
+    horizontal: "/logo-horizontal.png"
   },
   mentor: { name: "Sanjay Negi", role: "AI mentor" },
   voice: {

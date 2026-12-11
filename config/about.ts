@@ -10,7 +10,7 @@ export const about = {
       "I'm Sanjay Negi. After more than two decades across enterprise software design, development, testing, deployment, monitoring, and production support, I built my own route into AI Engineering.",
       "Today, I use that experience to help working professionals develop practical AI engineering capabilities—from building applications to delivering enterprise solutions and making sound architecture decisions."
     ],
-    highlights: ["20+ Years in Software Engineering", "AI Engineering • FDE • GenAI Architecture"],
+    highlights: ["22+ Years in Software Engineering", "AI Engineering • FDE • GenAI Architecture"],
     actions: [
       { label: "Explore My Flagship Mentorship", href: "/programs/", variant: "primary" as const, analyticsEvent: analytics.events.primaryCtaClick },
       { label: "My Teaching Philosophy", href: "#teaching-philosophy", variant: "secondary" as const, analyticsEvent: analytics.events.ctaClick }
