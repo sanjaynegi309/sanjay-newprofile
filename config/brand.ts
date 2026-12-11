@@ -15,11 +15,11 @@ export type BrandConfig = {
 };
 
 export const brand: BrandConfig = {
-  name: "SkillUp",
+  name: "SkillUp with Sanjay",
   legalName: "Deep Skills Network",
   tagline: "Mentor-led AI education for modern teams",
   description:
-    "SkillUp helps professionals and organizations build useful AI skills through structured programs, workshops, and hands-on learning.",
+    "Deep Skills Network helps professionals and organizations build useful AI skills through structured programs, workshops, and hands-on learning.",
   logo: {
     text: "Deep Skills Network",
     mark: "/logo.png",

@@ -5,7 +5,7 @@ export const selfPaced = {
     eyebrow: "Self-paced — coming soon",
     title: "One All-Access Pass. Every self-paced course.",
     description:
-      "SkillUp's recorded course library is in development. A single one-time payment of ₹1,499 will unlock every self-paced course — the ones live at launch and every one added afterward — with new courses shipping incrementally starting the month after launch. Join the waitlist to be notified the moment it opens."
+      "Deep Skills Network's recorded course library is in development. A single one-time payment of ₹1,499 will unlock every self-paced course — the ones live at launch and every one added afterward — with new courses shipping incrementally starting the month after launch. Join the waitlist to be notified the moment it opens."
   },
   howItWorks: {
     eyebrow: "How the All-Access Pass works",
