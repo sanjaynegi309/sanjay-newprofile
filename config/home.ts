@@ -55,7 +55,7 @@ export const home = {
   },
   mentor: {
     eyebrow: "Personally Led by Sanjay Negi",
-    title: "20+ Years of Engineering Experience. Practical AI Mentorship.",
+    title: "22+ Years of Engineering Experience. Practical AI Mentorship.",
     description: "Learn from a practitioner who connects software design, development, testing, deployment, and production operations with modern AI engineering.",
     quote: "Build. Evaluate. Review. Defend the Decisions.",
     action: { label: "Meet Your Mentor", href: "/about/", analyticsEvent: analytics.events.ctaClick }

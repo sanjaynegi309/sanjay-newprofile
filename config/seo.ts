@@ -1,6 +1,8 @@
 import { brand } from "./brand";
 import { site } from "./site";
 
+const seoSiteName = "Deep Skills Network";
+
 export type SeoConfig = {
   defaultTitle: string;
   titleTemplate: string;
@@ -33,8 +35,8 @@ export type SeoConfig = {
 };
 
 export const seo: SeoConfig = {
-  defaultTitle: brand.name,
-  titleTemplate: `%s | ${brand.name}`,
+  defaultTitle: seoSiteName,
+  titleTemplate: `%s | ${seoSiteName}`,
   defaultDescription: brand.description,
   canonicalBaseUrl: site.url,
   robots: {
@@ -43,7 +45,7 @@ export const seo: SeoConfig = {
   },
   openGraph: {
     type: "website",
-    siteName: brand.name,
+    siteName: seoSiteName,
     image: "/og-image.png",
     imageAlt: `${brand.name} preview image`,
     locale: site.locale

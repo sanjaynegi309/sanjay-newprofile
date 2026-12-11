@@ -24,7 +24,7 @@ const heroStages = [
 const guildMetrics = [
   ["12", "Additional months"],
   ["About 26", "Sessions over 12 months"],
-  ["60 min", "Per session"]
+  ["3 hours", "Per session"]
 ];
 ---
 
@@ -213,9 +213,20 @@ const guildMetrics = [
         ))}
       </div>
       <div class="mt-8 border-t border-white/10 pt-7">
-        <h3 class="font-display text-xl font-semibold text-white">Bonus</h3>
+        <h3 class="font-display text-xl font-semibold text-white">Your bonuses</h3>
         <ul class="mt-4 grid gap-3 sm:grid-cols-2">
-          {flagshipProgram.bonusItems.map((item) => <li class="glass-card flex gap-3 p-4 text-sm leading-6 text-white/70"><span aria-hidden="true" class="text-accent-300">✓</span><span>{item}</span></li>)}
+          <li class="glass-card p-4">
+            <p class="font-display text-base font-semibold text-white">Included with every enrolment</p>
+            <ul class="mt-3 grid gap-2 text-sm leading-6 text-white/70">
+              {flagshipProgram.bonusItems.map((item) => <li class="flex gap-3"><span aria-hidden="true" class="text-accent-300">✓</span><span>{item}</span></li>)}
+            </ul>
+          </li>
+          <li class="glass-card p-4">
+            <p class="font-display text-base font-semibold text-white">{flagshipProgram.foundingBonuses.heading}</p>
+            <ul class="mt-3 grid gap-2 text-sm leading-6 text-white/70">
+              {flagshipProgram.foundingBonuses.items.map((item) => <li class="flex gap-3"><span aria-hidden="true" class="text-accent-300">✓</span><span><strong class="font-semibold text-white">{item.lead}</strong> {item.detail}</span></li>)}
+            </ul>
+          </li>
         </ul>
       </div>
     </Container>
@@ -250,7 +261,7 @@ const guildMetrics = [
           </div>
           <aside class="rounded-surface border border-white/10 bg-black/35 p-6">
             <p class="text-xs font-semibold uppercase tracking-[0.12em] text-accent-300">How the Guild works</p>
-            <p class="mt-4 font-display text-2xl font-semibold leading-tight text-white">Every fortnight. 60 minutes. Real engineering and architecture discussions.</p>
+            <p class="mt-4 font-display text-2xl font-semibold leading-tight text-white">About 26 fortnightly group sessions of 3 hours each (about 78 live hours).</p>
             <p class="mt-4 text-sm leading-6 text-white/65">This is a structured group learning experience—not unlimited one-to-one mentorship or private architectural consultation.</p>
           </aside>
         </div>
@@ -260,7 +271,7 @@ const guildMetrics = [
         <div class="grid gap-8 p-6 sm:p-9 lg:grid-cols-[1fr_0.82fr] lg:p-12">
           <div><h3 class="font-display text-xl font-semibold text-white">Discussion themes</h3><div class="mt-5 grid gap-3 sm:grid-cols-2">{flagshipProgram.guildThemes.map((theme, index) => <div class="flex gap-3 border-l border-accent-400/50 py-1 pl-4 text-sm leading-6 text-white/70"><span class="font-mono text-xs text-accent-300">0{index + 1}</span><span>{theme}</span></div>)}</div></div>
           <div>
-            <p class="rounded-control border border-accent-400/30 bg-accent-950/20 p-5 text-sm leading-6 text-white/75"><strong class="text-white">Scheduling note:</strong> The Guild includes about 26 fortnightly sessions over 12 months, lasting 60 minutes each. Timing will be finalized in consultation with participating batches after enrollment.</p>
+            <p class="rounded-control border border-accent-400/30 bg-accent-950/20 p-5 text-sm leading-6 text-white/75"><strong class="text-white">Scheduling note:</strong> About 26 fortnightly group sessions of 3 hours each, about 78 live hours over 12 months. We agree the timing with each batch after enrolment.</p>
             <div class="mt-6"><RegistrationAction href="#batches" analyticsLabel="flagship_guild" class="w-full sm:w-auto" /></div>
           </div>
         </div>
@@ -274,5 +285,5 @@ const guildMetrics = [
 
   <section class="bg-black py-14 sm:py-16 lg:py-20"><Container size="md"><SectionHeader eyebrow="Frequently asked questions" title="What to know before you enroll." description="Clear expectations for a serious professional learning commitment." /><FAQ items={flagshipProgram.faq} class="mt-9" /></Container></section>
 
-  <section class="section-atmospheric relative overflow-hidden border-t border-white/10 py-14 sm:py-20"><InteractiveAIAmbientBackground variant="cta" /><Container size="md" class="relative z-10 overflow-visible text-center"><h2 class="gradient-heading overflow-visible pb-1 font-display text-3xl font-semibold leading-[1.16] tracking-tight sm:text-5xl sm:leading-[1.12]">Ready to Engineer the Next Generation of AI Systems?</h2><p class="mx-auto mt-5 max-w-3xl text-base leading-7 text-white/70">Join a focused professional journey from AI engineering to enterprise delivery and architecture—followed by a full year of continued technical discussions.</p><ul class="mt-7 flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm text-white/75">{["4-Month Live Flagship", "12-Month Post-Course Guild", "Production-Focused Projects", "Technical Resources & Interview Preparation", "Three Flexible Schedules"].map((item) => <li class="flex items-center gap-2"><span class="text-accent-300">✓</span>{item}</li>)}</ul><CohortCapacity class="mt-8 text-left" /><div class="mt-7"><RegistrationAction href="#batches" analyticsLabel="flagship_final" /></div><div class="mt-4"><a href={programBatches.waitlistUrl} target="_blank" rel="noopener noreferrer" class="inline-flex min-h-11 items-center justify-center text-center text-sm font-semibold text-accent-300 underline decoration-accent-400/50 underline-offset-4 hover:text-accent-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent-500">Not ready yet? Join the free community for bootcamps and the self-paced waitlist →<span class="sr-only"> (opens in new tab)</span></a></div><div class="mx-auto mt-5 max-w-2xl border-t border-white/10 pt-4 text-left"><p class="text-sm font-semibold text-white/75">Limited-Capacity Enrollment Policy</p><p class="mt-1 text-sm leading-6 text-white/60">Fees are non-refundable once you're enrolled, except where required by law or where we can't provide your batch. If your batch fills while your payment is in progress, you can switch batch, move to the next cohort, or get a full refund.</p></div><p class="mt-4 text-sm text-white/55">Designed exclusively for experienced working professionals.</p></Container></section>
+  <section class="section-atmospheric relative overflow-hidden border-t border-white/10 py-14 sm:py-20"><InteractiveAIAmbientBackground variant="cta" /><Container size="md" class="relative z-10 overflow-visible text-center"><h2 class="gradient-heading overflow-visible pb-1 font-display text-3xl font-semibold leading-[1.16] tracking-tight sm:text-5xl sm:leading-[1.12]">Ready to Engineer the Next Generation of AI Systems?</h2><p class="mx-auto mt-5 max-w-3xl text-base leading-7 text-white/70">Join a focused professional journey from AI engineering to enterprise delivery and architecture—followed by a full year of continued technical discussions.</p><ul class="mt-7 flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm text-white/75">{["4-Month Live Flagship", "12-Month Post-Course Guild", "Production-Focused Projects", "Technical Resources & Interview Preparation", "Three Flexible Schedules"].map((item) => <li class="flex items-center gap-2"><span class="text-accent-300">✓</span>{item}</li>)}</ul><CohortCapacity class="mt-8 text-left" /><div class="mt-7"><RegistrationAction href="#batches" analyticsLabel="flagship_final" /></div><div class="mt-4"><a href={programBatches.waitlistUrl} target="_blank" rel="noopener noreferrer" class="inline-flex min-h-11 items-center justify-center text-center text-sm font-semibold text-accent-300 underline decoration-accent-400/50 underline-offset-4 hover:text-accent-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent-500">Not ready yet? Join the free community for bootcamps and the self-paced waitlist →<span class="sr-only"> (opens in new tab)</span></a></div><div class="mx-auto mt-5 max-w-2xl border-t border-white/10 pt-4 text-left"><p class="text-sm font-semibold text-white/75">Limited-Capacity Enrollment Policy</p><p class="mt-1 text-sm leading-6 text-white/60">Seats are limited to 15 per batch and each seat is reserved for you, so fees are non-refundable. Every batch runs on its scheduled dates, however many learners join.</p></div><p class="mt-4 text-sm text-white/55">Designed exclusively for experienced working professionals.</p></Container></section>
 </BaseLayout>

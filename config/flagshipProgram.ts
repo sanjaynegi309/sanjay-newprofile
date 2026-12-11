@@ -50,6 +50,13 @@ export const flagshipProgram = {
     { title: "Professional Growth", items: ["Professional peer-learning opportunities", "Continued learning through the post-course Guild"] }
   ],
   bonusItems: ["LinkedIn Profile Building course access", "Vibe Coding course access"],
+  foundingBonuses: {
+    heading: "Founding bonuses: enrol by Thu 31 Dec 2026",
+    items: [
+      { lead: "Every SkillUp bootcamp in 2027, free.", detail: "Five in January, then one a month." },
+      { lead: "Repeat your batch in the next cohort, free.", detail: "Learn it again with the newer tools." }
+    ]
+  },
   deliverables: [
     { number: "01", title: "Working AI application", type: "Build artifact", description: "A practical AI-powered application shaped through production-oriented implementation and evaluation." },
     { number: "02", title: "Production AI architecture blueprint", type: "Architecture artifact", description: "A system blueprint covering components, integrations, resilience, security, observability, and scale." },
@@ -64,14 +71,14 @@ export const flagshipProgram = {
     { question: "How is my batch confirmed?", answer: "When you enroll. Each batch has its own enrollment link, so your payment reserves your seat in that batch. Each batch is limited to 15 learners." },
     { question: "When does my batch start?", answer: `${batchStartSummary}. Pre-work opens ${programBatches.cohort.preworkOpens} and is due at the end of week 2.` },
     { question: "What happens after the four-month program?", answer: "Participants receive an additional 12 months of group-based production AI project and architecture discussions through the SkillUp Production AI Engineering & Architecture Guild." },
-    { question: "How often are Guild sessions held?", answer: "The Guild includes about 26 sessions over 12 months. Sessions are planned fortnightly and last 60 minutes. Timings will be finalized in consultation with participating batches." },
+    { question: "How often are Guild sessions held?", answer: "About 26 fortnightly group sessions of 3 hours each, about 78 live hours over 12 months. We agree the timing with each batch after enrolment." },
     { question: "Will I receive learning resources?", answer: "Yes. Session-wise technical handouts, quizzes, interview preparation questions, architecture references, and engineering starter resources are included." },
     { question: "What if I miss a live class?", answer: "You'll have lifetime access to recordings of all live sessions, so you can revisit any class you miss and review the material at your own pace." },
     { question: "How do I join sessions and watch recordings?", answer: "After you enroll, sign in to the learning platform (learn.sanjaynegi.in) with your phone number and a one-time code. Live sessions and their Zoom links are under WORKSHOPS; recordings and course material are under COURSES." },
     { question: "Will I work on projects?", answer: "Yes. Practical project work and a portfolio-ready capstone form part of the learning experience." },
     { question: "Do I need coding experience?", answer: "Hands-on engineering practice is central to the program. Experienced professionals without regular coding experience should expect additional preparation and independent practice. The pre-work (P1 infrastructure and P2 ML foundations) shows you exactly what's expected. If it feels out of reach, talk to us before you enroll." },
     { question: "Is placement guaranteed?", answer: "No. The program is focused on building professional capabilities, practical engineering judgment, and relevant technical experience. Job placement or specific career outcomes are not guaranteed." },
-    { question: "What is the refund policy?", answer: "Fees are non-refundable once you're enrolled, except where required by law or where we can't provide your batch. If your batch fills while your payment is in progress, you can switch batch, move to the next cohort, or get a full refund." },
+    { question: "What is the refund policy?", answer: "Seats are limited to 15 per batch and each seat is reserved for you, so fees are non-refundable. Every batch runs on its scheduled dates, however many learners join." },
     { question: "Where can I view the price?", answer: "Program fees and enrollment details are available on the registration page when you select “Reserve Your Seat.”" }
   ]
 } as const;

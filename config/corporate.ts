@@ -5,7 +5,7 @@ export const corporate = {
     eyebrow: "Corporate training",
     title: "Build AI Capabilities That Translate Into Business Outcomes.",
     description:
-      "Practical, customizable AI engineering and GenAI training for teams that want to identify valuable opportunities, build reliable solutions, and develop stronger technical decision-making. Personally designed and led by Sanjay Negi, drawing on 20+ years of software engineering experience.",
+      "Practical, customizable AI engineering and GenAI training for teams that want to identify valuable opportunities, build reliable solutions, and develop stronger technical decision-making. Personally designed and led by Sanjay Negi, drawing on 22+ years of software engineering experience.",
     actions: [
       {
         label: "Discuss Your Team's AI Training Needs",
@@ -20,7 +20,7 @@ export const corporate = {
       }
     ],
     metrics: [
-      { label: "Experience", value: "20+ years" },
+      { label: "Experience", value: "22+ years" },
       { label: "Led by", value: "Sanjay Negi" },
       { label: "Approach", value: "Goal first" }
     ]

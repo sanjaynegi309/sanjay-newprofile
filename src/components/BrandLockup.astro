@@ -4,7 +4,7 @@ import { withBase } from "@utils/url";
 interface Props { lazy?: boolean; }
 const { lazy = false } = Astro.props;
 ---
-<a class="brand-lockup" href={withBase("/")} aria-label={`${brand.name} with ${brand.mentor.name} home`}>
-  <img src={withBase(brand.logo.mark)} alt="" width="32" height="32" loading={lazy ? "lazy" : "eager"} />
-  <span><strong>{brand.logo.text}</strong><small>with {brand.mentor.name}</small></span>
+<a class="brand-lockup" href={withBase("/")} aria-label="Deep Skills Network home">
+  <img src={withBase(brand.logo.mark)} alt="Deep Skills Network" width="40" height="40" loading={lazy ? "lazy" : "eager"} />
+  <strong>{brand.logo.text}</strong>
 </a>
