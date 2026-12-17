@@ -7,7 +7,7 @@ export type AnnouncementConfig = {
 
 export const announcement: AnnouncementConfig = {
   enabled: true,
-  message: "Free live masterclass · Why AI demos fail in production · Sat 12 Dec, 7 PM IST",
+  message: "Free live masterclass · Will AI take my job even if I learn AI? · Sat 19 Dec, 7 PM IST · 3 hours",
   actionLabel: "Register free →",
-  href: "https://learn.sanjaynegi.in/l/62bbdfc9b2"
+  href: "https://learn.sanjaynegi.in/l/adff39aacd"
 } as const;
