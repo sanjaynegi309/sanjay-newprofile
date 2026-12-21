@@ -10,9 +10,6 @@ interface Props {
 
 const { variant } = Astro.props;
 const isFeature = variant === "feature";
-const eventDetails = isFeature
-  ? [masterclass.date, masterclass.time, masterclass.duration, masterclass.format]
-  : [masterclass.date, masterclass.time];
 ---
 
 {masterclass.active && (
@@ -23,7 +20,6 @@ const eventDetails = isFeature
         ? "border-y border-white/10 bg-atmosphere-rich py-14 sm:py-16 lg:py-20"
         : "bg-black pt-14 sm:pt-16 lg:pt-20"
     ]}
-    data-masterclass-ends-at={masterclass.endsAt}
     aria-labelledby={`masterclass-${variant}-title`}
   >
     <Container>
@@ -38,7 +34,6 @@ const eventDetails = isFeature
         <span class="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-accent-300 via-purple-400 to-transparent" aria-hidden="true"></span>
 
         <div class:list={[isFeature ? "p-6 sm:p-8 lg:p-10" : "min-w-0"]}>
-          {!isFeature && <p class="workshop-annotation">Start free</p>}
           <div class:list={["flex flex-wrap items-center gap-3", !isFeature && "mt-4"]}>
             <Badge tone="accent">{masterclass.label}</Badge>
             <span class="font-mono text-xs font-semibold uppercase tracking-[0.14em] text-white/70">Free</span>
@@ -53,18 +48,7 @@ const eventDetails = isFeature
           >
             {masterclass.title}
           </h2>
-          {isFeature && <p class="mt-2 font-display text-xl font-semibold text-accent-200 sm:text-2xl">{masterclass.subtitle}</p>}
-
-          <p class:list={["flex flex-wrap items-center gap-x-2 gap-y-1 font-medium text-white/80", isFeature ? "mt-5 text-sm" : "mt-3 text-sm"]}>
-            {eventDetails.map((detail, index) => (
-              <span class="contents">
-                {index > 0 && <span class="text-accent-300" aria-hidden="true">·</span>}
-                <span>{detail}</span>
-              </span>
-            ))}
-          </p>
-
-          {isFeature ? (
+{isFeature ? (
             <>
               <p class="mt-5 max-w-3xl text-base leading-7 text-white/70">{masterclass.description}</p>
               <ul class="mt-6 grid gap-3 text-sm leading-6 text-white/75">
@@ -75,10 +59,9 @@ const eventDetails = isFeature
                   </li>
                 ))}
               </ul>
-              <p class="mt-6 border-l-2 border-purple-400 pl-4 text-sm font-semibold leading-6 text-white/85">{masterclass.bonus}</p>
             </>
           ) : (
-            <p class="mt-4 text-sm leading-6 text-white/70">New here? Start with the free masterclass before choosing a bootcamp.</p>
+            <p class="mt-4 text-sm leading-6 text-white/70">New here? Start with the free sessions before choosing a bootcamp.</p>
           )}
         </div>
 
@@ -90,7 +73,7 @@ const eventDetails = isFeature
             rel="noopener"
             class="w-full sm:w-auto"
           >
-            Register free
+            {masterclass.actionLabel}
             <span class="sr-only"> (opens in new tab)</span>
           </Button>
         </div>
@@ -98,10 +81,3 @@ const eventDetails = isFeature
     </Container>
   </section>
 )}
-
-<script is:inline>
-  document.querySelectorAll("[data-masterclass-ends-at]").forEach((promotion) => {
-    const endsAt = promotion.getAttribute("data-masterclass-ends-at");
-    if (endsAt && Date.now() > new Date(endsAt).getTime()) promotion.hidden = true;
-  });
-</script>

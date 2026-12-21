@@ -1,13 +1,15 @@
 export type AnnouncementConfig = {
   enabled: boolean;
   message: string;
+  mobileMessage: string;
   actionLabel: string;
   href: string;
 };
 
 export const announcement: AnnouncementConfig = {
   enabled: true,
-  message: "Free live masterclass · Will AI take my job even if I learn AI? · Sat 19 Dec, 7 PM IST · 3 hours",
-  actionLabel: "Register free →",
+  message: "Free live AI sessions and first news of new cohorts · Join The Free AI Builder's Circle",
+  mobileMessage: "Free AI sessions and course news · Join the free Circle →",
+  actionLabel: "Join free →",
   href: "https://learn.sanjaynegi.in/l/adff39aacd"
 } as const;

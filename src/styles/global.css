@@ -83,6 +83,26 @@ dd {
     line-height: 1.35;
     text-decoration: none;
   }
+  .announcement-mobile-message {
+    display: none;
+  }
+  @media (max-width: 639px) {
+    .announcement-bar a {
+      gap: 0.35rem;
+      padding-inline: 0.5rem;
+      white-space: nowrap;
+      font-size: 0.6875rem;
+    }
+    .announcement-desktop-message {
+      display: none;
+    }
+    .announcement-desktop-action {
+      display: none;
+    }
+    .announcement-mobile-message {
+      display: inline;
+    }
+  }
   .announcement-bar strong {
     flex-shrink: 0;
     color: var(--link);

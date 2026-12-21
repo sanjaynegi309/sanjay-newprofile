@@ -1,23 +1,18 @@
 export const masterclass = {
   active: true,
-  title: "Why AI demos fail in production",
-  subtitle: "and the 4-layer architecture that fixes it",
-  label: "Free live masterclass",
-  date: "Saturday, 12 December 2026",
-  time: "7:00 PM IST",
-  duration: "90 minutes",
-  format: "Live online",
+  title: "The Free AI Builder's Circle",
+  subtitle: "",
+  label: "Free, live, on Zoom",
   description:
-    "A free live session for experienced engineers, tech leads and architects: the failure modes I see most often between demo and production, and the four layers every production AI system needs.",
+    "AI can now write the code for a RAG app or an agent. It can't design the system, judge the trade-offs or own the risk when it fails. In these free live sessions we practise exactly that, hands-on: masterclasses, build-alongs and open Q&A for experienced engineers who are new to AI.",
   points: [
-    "Why AI systems fail at the edges, not in the model",
-    "The four layers: Application, Intelligence, Knowledge and Operations",
-    "How to review an AI design before it reaches real users"
+    "One practical topic per session, from RAG design to safe agents",
+    "Coders and non-coders welcome",
+    "First notice of new cohorts and bootcamps"
   ],
-  bonus: "Includes the 40-question Production AI Architecture Checklist",
-  registerUrl: "https://learn.sanjaynegi.in/l/62bbdfc9b2",
+  registerUrl: "https://learn.sanjaynegi.in/l/adff39aacd",
+  actionLabel: "Join the free Circle →",
   coverImage: "/images/masterclass-cover.png",
   coverAlt:
-    "Free live masterclass: Why AI demos fail in production, Saturday 12 December, 7 PM IST",
-  endsAt: "2026-12-12T20:30:00+05:30"
+    "The Free AI Builder's Circle"
 } as const;

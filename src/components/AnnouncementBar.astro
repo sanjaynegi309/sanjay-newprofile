@@ -12,8 +12,9 @@ import { announcement } from "@config/announcement";
       data-analytics-event={analytics.events.outboundLink}
       data-analytics-label="announcement_bar"
     >
-      <span>{announcement.message}</span>
-      <strong>{announcement.actionLabel}</strong>
+      <span class="announcement-desktop-message">{announcement.message}</span>
+      <strong class="announcement-desktop-action">{announcement.actionLabel}</strong>
+      <span class="announcement-mobile-message">{announcement.mobileMessage}</span>
       <span class="sr-only"> (opens in a new tab)</span>
     </a>
   </aside>
